@@ -1,0 +1,22 @@
+[
+  {
+    "label": "case1_as_is",
+    "command": "python case1_as_is.py",
+  },
+  {
+    "label": "case2_w_hash",
+    "command": "python case2_w_hash.py",
+  },
+  {
+    "label": "case3_w_salt_hash",
+    "command": "python case3_w_salt_hash.py",
+  },
+  {
+    "label": "hash_example",
+    "command": "python hash_example.py",
+  },
+  {
+    "label": "rainbow_table",
+    "command": "python rainbow_table.py",
+  },
+]
